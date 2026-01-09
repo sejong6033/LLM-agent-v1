@@ -1,2 +1,1 @@
-# git-conflict-sandbox
-Github conflicts simulation sandbox
+#리드미 작성중입니다! 다들 화이팅이에요
